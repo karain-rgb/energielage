@@ -1,14 +1,14 @@
 {
   "id": "gas-storage-de",
   "unit": "%",
-  "fetchedAt": "2026-12-31T12:19:30.287Z",
-  "sourceDate": "2026-12-29",
+  "fetchedAt": "2027-01-01T12:49:01.657Z",
+  "sourceDate": "2026-12-30",
   "cadence": "daily",
   "source": {
     "name": "GIE AGSI+",
     "url": "https://agsi.gie.eu/"
   },
-  "current": 46.08,
+  "current": 46.3,
   "series": [
     {
       "d": "2019-01-06",
@@ -1257,10 +1257,6 @@
     {
       "d": "2024-12-22",
       "v": 82.6
-    },
-    {
-      "d": "2024-12-28",
-      "v": 81.12
     },
     {
       "d": "2024-12-29",
@@ -4185,11 +4181,15 @@
     {
       "d": "2026-12-29",
       "v": 46.08
+    },
+    {
+      "d": "2026-12-30",
+      "v": 46.3
     }
   ],
   "context": {
     "kind": "seasonal-corridor",
-    "typicalNow": 75.005,
+    "typicalNow": 74.7,
     "corridor": [
       {
         "md": "01-01",
